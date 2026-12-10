@@ -1,6 +1,6 @@
+import math
 import unittest
 from pathlib import Path
-import math
 
 import numpy as np
 

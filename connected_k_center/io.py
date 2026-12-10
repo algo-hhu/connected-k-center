@@ -1,5 +1,5 @@
-from typing import Iterable, TextIO, Tuple, Union
 from os import PathLike
+from typing import Iterable, TextIO, Tuple, Union
 
 import numpy as np
 

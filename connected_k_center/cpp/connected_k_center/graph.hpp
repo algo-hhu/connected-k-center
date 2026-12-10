@@ -24,11 +24,11 @@ namespace ckc{
 				degrees[i] = static_cast<int>(adj[i].size());
 			}
 		}
-		
+
 
 		void add_edge(int u, int v);	//adds edge {u,v} to graph
 
-		
+
 		/**
 		 * Determines all connected components (sub-paths) from the adjacency list.
 		 *
