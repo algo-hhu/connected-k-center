@@ -14,7 +14,6 @@ extension = Extension(
         "connected_k_center/cpp/geometry.cpp",
         "connected_k_center/cpp/graph.cpp",
     ],
-
     include_dirs=["connected_k_center/cpp"],
 )
 
@@ -45,9 +44,7 @@ class BuildExt(build_ext):
             extension.extra_compile_args = (
                 list(extension.extra_compile_args) + compile_args
             )
-            extension.extra_link_args = (
-                list(extension.extra_link_args) + link_args
-            )
+            extension.extra_link_args = list(extension.extra_link_args) + link_args
 
         try:
             build_ext.build_extensions(self)
